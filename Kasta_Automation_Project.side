@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "id": "f52514ff-790e-4b5c-8530-ddb866552e7e",
   "version": "2.0",
@@ -505,3 +506,6 @@
   "urls": ["https://kasta.ua/"],
   "plugins": []
 }
+=======
+
+>>>>>>> a0ef14b164c0ddda0125ef6475dcdfe33bcd7fd2

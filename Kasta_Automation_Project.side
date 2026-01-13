@@ -1,0 +1,507 @@
+{
+  "id": "f52514ff-790e-4b5c-8530-ddb866552e7e",
+  "version": "2.0",
+  "name": "Kasta_Automation_Project",
+  "url": "https://kasta.ua",
+  "tests": [{
+    "id": "5e6714d1-8099-468d-8e03-b145808ada80",
+    "name": "Check product category",
+    "commands": [{
+      "id": "23470410-f836-46e6-a8c1-fe81836343c7",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "89ac50fc-d98c-40f4-baf0-2b25fb9de9af",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1617x865",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "60b62f53-3c07-46a0-b6ad-9fa308c7902a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.menu__label",
+      "targets": [
+        ["css=.menu__label", "css:finder"],
+        ["xpath=//details[@id='menuVertical']/summary/span", "xpath:idRelative"],
+        ["xpath=//span", "xpath:position"],
+        ["xpath=//span[contains(.,'Каталог')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "1cd00a54-bd38-4253-8e09-4c69d1788688",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Краса та здоров'я",
+      "targets": [
+        ["linkText=Краса та здоров'я", "linkText"],
+        ["css=.menu-vertical__item:nth-child(4) > .menu-vertical__link", "css:finder"],
+        ["xpath=//ul[@id='mk_menu']/li[4]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/uk/market/krasota/')]", "xpath:href"],
+        ["xpath=//details/div/ul/li[4]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b8bb3365-a5e0-47ce-b615-62d44785c260",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Краса та здоров'я",
+      "targets": [
+        ["linkText=Краса та здоров'я", "linkText"],
+        ["css=.active > .menu-vertical__link", "css:finder"],
+        ["xpath=//ul[@id='mk_menu']/li[4]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/uk/market/krasota/')]", "xpath:href"],
+        ["xpath=//details/div/ul/li[4]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8b6135d5-386f-4263-8340-0b2aafe69523",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4f1ffff4-0f22-431b-b64e-dd2c90143316",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Аксесуари",
+      "targets": [
+        ["linkText=Аксесуари", "linkText"],
+        ["css=.active > .menu-vertical__link", "css:finder"],
+        ["xpath=//a[contains(text(),'Аксесуари')]", "xpath:link"],
+        ["xpath=//ul[@id='mk_menu']/li[6]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/uk/market/aksessuary/')]", "xpath:href"],
+        ["xpath=//details/div/ul/li[6]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Аксесуари')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0d425e5e-8daa-40f6-b886-d1f03b9b6e05",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.t-accent\\3Ahover:nth-child(1)",
+      "targets": [
+        ["css=.t-accent\\3Ahover:nth-child(1)", "css:finder"],
+        ["xpath=(//a[contains(text(),'Одяг')])[2]", "xpath:link"],
+        ["xpath=//form[@id='filters']/div[3]/div[2]/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '/uk/market/odezhda/')])[2]", "xpath:href"],
+        ["xpath=//div[3]/div[2]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "abe28db6-6bd0-4953-8167-64ddf7046fae",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.t-accent\\3Ahover:nth-child(1)",
+      "targets": [
+        ["css=.t-accent\\3Ahover:nth-child(1)", "css:finder"],
+        ["xpath=(//a[contains(text(),'Одяг')])[2]", "xpath:link"],
+        ["xpath=//form[@id='filters']/div[3]/div[2]/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '/uk/market/odezhda/')])[2]", "xpath:href"],
+        ["xpath=//div[3]/div[2]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bbaeaa67-51eb-4220-967c-bf1951ba4687",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hidden\\3A detailed",
+      "targets": [
+        ["css=.hidden\\3A detailed", "css:finder"],
+        ["xpath=//form[@id='filters']/div[3]/div[2]/div/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "604c443a-fc79-49d0-bbe4-9df24830c9d7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.bottom-0",
+      "targets": [
+        ["css=.bottom-0", "css:finder"],
+        ["xpath=//div[@id='catalogue']/div[2]/div[3]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div[3]/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "41c163ef-4191-4789-b8bf-049cfdef4505",
+      "comment": "",
+      "command": "click",
+      "target": "css=.shrink-0:nth-child(17)",
+      "targets": [
+        ["css=.shrink-0:nth-child(17)", "css:finder"],
+        ["xpath=(//a[contains(text(),'Чоловікам')])[2]", "xpath:link"],
+        ["xpath=//div[@id='catalogue']/div[2]/div[3]/div/div/a[17]", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/uk/market/muzhskie-aksessuary/')]", "xpath:href"],
+        ["xpath=//div[3]/div/div/a[17]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "97f01112-c615-48a7-b244-3480be6ed849",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,204)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4a5880c9-9b4f-4d44-8b45-808dbae4ec17",
+      "comment": "",
+      "command": "click",
+      "target": "css=#\\31 9932971\\3A 702 .lazy",
+      "targets": [
+        ["css=#\\31 9932971\\3A 702 .lazy", "css:finder"],
+        ["xpath=//img[@title='Універсальні зимові рукавички N704. S/7; Сенсор; Водовідштовхувальні. Антиковзні. Фліс. Чорний. Термоперчатки. Storm N_704 (306442724)']", "xpath:img"],
+        ["xpath=//article[@id='19932971:702']/div/div/form/div/a/span/img", "xpath:idRelative"],
+        ["xpath=//article[3]/div/div/form/div/a/span/img", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "eb30b0c5-d75a-4ad1-b45b-34b66417bf1b",
+    "name": "product search and addition",
+    "commands": [{
+      "id": "980c08bd-9197-482d-9b9a-d4fbac94b136",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "29bc97fa-8485-4d80-9d01-691bdc12cce5",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1617x865",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ae779d3a-9357-473d-abd4-e9f0987ecc74",
+      "comment": "",
+      "command": "click",
+      "target": "name=q",
+      "targets": [
+        ["name=q", "name"],
+        ["css=.input-box", "css:finder"],
+        ["xpath=//input[@name='q']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div[2]/div/div[4]/div/form/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e16866f9-6a3b-4922-b1e0-1410926ab5e1",
+      "comment": "",
+      "command": "type",
+      "target": "name=q",
+      "targets": [
+        ["name=q", "name"],
+        ["css=.input-box", "css:finder"],
+        ["xpath=//input[@name='q']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div[2]/div/div[4]/div/form/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "фотополімерна смола"
+    }, {
+      "id": "bdd6b791-95e6-47eb-81e3-3ddbe93bb5f0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.search__btn",
+      "targets": [
+        ["css=.search__btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div[2]/div/div[4]/div/form/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "414ab7a3-a24d-45aa-b9c0-6d4b6d0d0cc2",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,1088)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "96a26fe9-f090-4c83-b27a-5fcc4052f869",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,1303)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9f102fd9-c888-460c-b4c8-6911ac0f5dcf",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1598,1604"
+    }, {
+      "id": "84694306-7067-4c8e-a474-4c85be2073ae",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1598,1604"
+    }, {
+      "id": "eeae2ae4-2f69-42fd-a3bc-a6148195aecd",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": "1598,1604"
+    }, {
+      "id": "99e4ac72-f299-4537-8b37-dff6fd09d074",
+      "comment": "",
+      "command": "click",
+      "target": "css=#\\32 6840321\\3A 621 .lazy",
+      "targets": [
+        ["css=#\\32 6840321\\3A 621 .lazy", "css:finder"],
+        ["xpath=//img[@title='Фотополімерна смола ABS-like 3.0 plus 2 кг Grey (50.103.0216) Elegoo (361854405)']", "xpath:img"],
+        ["xpath=//article[@id='26840321:621']/div/div/form/div/a/span/img", "xpath:idRelative"],
+        ["xpath=//article[10]/div/div/form/div/a/span/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "eeaafff0-4410-43a8-819e-9deae1cfd7d6",
+      "comment": "",
+      "command": "click",
+      "target": "id=productBuy",
+      "targets": [
+        ["id=productBuy", "id"],
+        ["css=#productBuy", "css:finder"],
+        ["xpath=//button[@id='productBuy']", "xpath:attributes"],
+        ["xpath=//div[@id='pdRoot']/div[4]/div/div/form/div[3]/div/div[4]/div/button", "xpath:idRelative"],
+        ["xpath=//div[4]/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Купити')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "12439332-b13c-460c-a710-c100e7512373",
+      "comment": "",
+      "command": "click",
+      "target": "css=.b-main:nth-child(1)",
+      "targets": [
+        ["css=.b-main:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='cartContent']/div[2]/div[4]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div[4]/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "da7caf8b-fc68-4f0a-acdf-328a74ab35cd",
+    "name": "Check product filters",
+    "commands": [{
+      "id": "87b340c4-6b47-4c74-b5f1-829347854e6b",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b7f6cf5b-8ac9-432a-b54d-d54d39c03a45",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1628x865",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "13e5d902-b7f5-4d62-96c6-4616de707f97",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.flex-shrink-0:nth-child(4) > .dsc__tab",
+      "targets": [
+        ["css=.flex-shrink-0:nth-child(4) > .dsc__tab", "css:finder"],
+        ["xpath=//div[@id='root']/div[2]/div/div[5]/div/a[4]/div", "xpath:idRelative"],
+        ["xpath=//a[4]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2e1e0cdb-8d9a-4e44-9e65-5a961b0be57c",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.flex-shrink-0:nth-child(4) > .dsc__tab",
+      "targets": [
+        ["css=.flex-shrink-0:nth-child(4) > .dsc__tab", "css:finder"],
+        ["xpath=//div[@id='root']/div[2]/div/div[5]/div/a[4]/div", "xpath:idRelative"],
+        ["xpath=//a[4]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "10ada50b-0969-47f5-a094-16e5de1fbb75",
+      "comment": "",
+      "command": "click",
+      "target": "css=.menu__label",
+      "targets": [
+        ["css=.menu__label", "css:finder"],
+        ["xpath=//details[@id='menuVertical']/summary/span", "xpath:idRelative"],
+        ["xpath=//span", "xpath:position"],
+        ["xpath=//span[contains(.,'Каталог')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9e158383-4db2-4e17-8c52-d077319d8aae",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Взуття",
+      "targets": [
+        ["linkText=Взуття", "linkText"],
+        ["css=.menu-vertical__item:nth-child(2) > .menu-vertical__link", "css:finder"],
+        ["xpath=//a[contains(text(),'Взуття')]", "xpath:link"],
+        ["xpath=//ul[@id='mk_menu']/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/uk/market/obuv/')]", "xpath:href"],
+        ["xpath=//details/div/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Взуття')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "78f4e93d-d960-4505-ad64-329e40a630c0",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Взуття",
+      "targets": [
+        ["linkText=Взуття", "linkText"],
+        ["css=.active > .menu-vertical__link", "css:finder"],
+        ["xpath=//a[contains(text(),'Взуття')]", "xpath:link"],
+        ["xpath=//ul[@id='mk_menu']/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/uk/market/obuv/')]", "xpath:href"],
+        ["xpath=//details/div/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Взуття')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "296cf956-4249-4062-a6a5-2ad7988bd808",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.menu-vertical__item:nth-child(3) .menu-vertical__category-icon",
+      "targets": [
+        ["css=.menu-vertical__item:nth-child(3) .menu-vertical__category-icon", "css:finder"],
+        ["xpath=//img[contains(@src,'https://cdn.kasta.ua/imgw/loc/44x44/s3/uploads/menu_icons/2019/08/419/fa8c6575b52643f49adf5da4ada20305.png')]", "xpath:img"],
+        ["xpath=//ul[@id='mk_menu']/li[3]/a/img", "xpath:idRelative"],
+        ["xpath=//li[3]/a/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e76fc1fa-43d7-4c70-b38a-67cd2eb96c4f",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.ts-active .menu-vertical__category-icon",
+      "targets": [
+        ["css=.ts-active .menu-vertical__category-icon", "css:finder"],
+        ["xpath=//img[contains(@src,'https://cdn.kasta.ua/imgw/loc/44x44/s3/uploads/menu_icons/2019/08/419/fa8c6575b52643f49adf5da4ada20305.png')]", "xpath:img"],
+        ["xpath=//ul[@id='mk_menu']/li[3]/a/img", "xpath:idRelative"],
+        ["xpath=//li[3]/a/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3f43bbb7-2484-48b1-af8d-25054fdcc134",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.menu-vertical__item:nth-child(4) .menu-vertical__category-icon",
+      "targets": [
+        ["css=.menu-vertical__item:nth-child(4) .menu-vertical__category-icon", "css:finder"],
+        ["xpath=//img[contains(@src,'https://cdn.kasta.ua/imgw/loc/44x44/s3/uploads/menu_icons/2019/08/420/70dc5d3d8d9d45e39ca1b0258651ae26.png')]", "xpath:img"],
+        ["xpath=//ul[@id='mk_menu']/li[4]/a/img", "xpath:idRelative"],
+        ["xpath=//li[4]/a/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c7beef0d-45d2-423e-910e-278eabd9f409",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.active .menu-vertical__category-icon",
+      "targets": [
+        ["css=.active .menu-vertical__category-icon", "css:finder"],
+        ["xpath=//img[contains(@src,'https://cdn.kasta.ua/imgw/loc/44x44/s3/uploads/menu_icons/2019/08/420/70dc5d3d8d9d45e39ca1b0258651ae26.png')]", "xpath:img"],
+        ["xpath=//ul[@id='mk_menu']/li[4]/a/img", "xpath:idRelative"],
+        ["xpath=//li[4]/a/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "296d4ea6-7999-43c0-ba4b-b9a570bd8e6e",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Електроніка та техніка",
+      "targets": [
+        ["linkText=Електроніка та техніка", "linkText"],
+        ["css=.menu-vertical__item:nth-child(7) > .menu-vertical__link", "css:finder"],
+        ["xpath=//a[contains(text(),'Електроніка та техніка')]", "xpath:link"],
+        ["xpath=//ul[@id='mk_menu']/li[7]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/uk/market/elektronika-i-bytovaya-tekhnika/')]", "xpath:href"],
+        ["xpath=//details/div/ul/li[7]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Електроніка та техніка')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "4ff3d785-7c49-42e3-8220-20977f033a58",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Електроніка та техніка",
+      "targets": [
+        ["linkText=Електроніка та техніка", "linkText"],
+        ["css=.active > .menu-vertical__link", "css:finder"],
+        ["xpath=//a[contains(text(),'Електроніка та техніка')]", "xpath:link"],
+        ["xpath=//ul[@id='mk_menu']/li[7]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/uk/market/elektronika-i-bytovaya-tekhnika/')]", "xpath:href"],
+        ["xpath=//details/div/ul/li[7]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Електроніка та техніка')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "acba53ac-6736-43fa-bbbd-a18e74c1f630",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Товари для дому",
+      "targets": [
+        ["linkText=Товари для дому", "linkText"],
+        ["css=.active > .menu-vertical__link", "css:finder"],
+        ["xpath=//a[contains(text(),'Товари для дому')]", "xpath:link"],
+        ["xpath=//ul[@id='mk_menu']/li[8]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/uk/market/tovary-dlya-doma/')]", "xpath:href"],
+        ["xpath=//details/div/ul/li[8]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Товари для дому')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "33106f7d-7a8a-48cf-a34f-06d54f6e2664",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,306)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8ae237dc-7b9b-457e-9f8a-8f4a1c033905",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Дівчаткам(544)",
+      "targets": [
+        ["linkText=Дівчаткам(544)", "linkText"],
+        ["css=#OmFmZmlsaWF0aW9uZGl2Y2hhdGthbQ > .block", "css:finder"],
+        ["xpath=//label[@id='OmFmZmlsaWF0aW9uZGl2Y2hhdGthbQ']/a", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/label/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Дівчаткам(544)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "6ffd89c4-effa-4d2d-8c2a-10e26cca114b",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["5e6714d1-8099-468d-8e03-b145808ada80"]
+  }],
+  "urls": ["https://kasta.ua/"],
+  "plugins": []
+}
